@@ -1,0 +1,83 @@
+ [
+    {
+      "id": 1,
+      "title": "The Silent Forest",
+      "text": "A peaceful journey through nature that reveals the hidden secrets of the forest.",
+      "rating": 4.5,
+      "img": "assets/images/img_1.png",
+      "audio": "assets/audio/silent_forest.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Mind Power",
+      "text": "Unlock your inner strength and improve your mindset for success and happiness.",
+      "rating": 4.8,
+      "img": "assets/images/img_2.png",
+      "audio": "assets/audio/mind_power.mp3"
+    },
+    {
+      "id": 3,
+      "title": "The Last Kingdom",
+      "text": "An epic tale of courage, war, and destiny set in an ancient kingdom.",
+      "rating": 4.6,
+      "img": "assets/images/img.png",
+      "audio": "assets/audio/last_kingdom.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Daily Motivation",
+      "text": "Short motivational stories to inspire you every single day.",
+      "rating": 4.4,
+      "img": "assets/images/img_3.png",
+      "audio": "assets/audio/daily_motivation.mp3"
+    },
+    {
+      "id": 5,
+      "title": "Deep Focus",
+      "text": "Master the art of concentration and eliminate distractions in a busy world.",
+      "rating": 4.7,
+      "img": "assets/images/img_4.png",
+      "audio": "assets/audio/deep_focus.mp3"
+    },
+    {
+      "id": 6,
+      "title": "Rich Habits",
+      "text": "Daily habits and routines that successful people follow to build wealth.",
+      "rating": 4.6,
+      "img": "assets/images/img_5.png",
+      "audio": "assets/audio/rich_habits.mp3"
+    },
+    {
+      "id": 7,
+      "title": "The Art of Peace",
+      "text": "A calming guide to finding balance and inner peace in modern life.",
+      "rating": 4.3,
+      "img": "assets/images/img_6.png",
+      "audio": "assets/audio/art_of_peace.mp3"
+    },
+    {
+      "id": 8,
+      "title": "Think Big",
+      "text": "Expand your thinking and achieve goals beyond your limits.",
+      "rating": 4.5,
+      "img": "assets/images/img_7.png",
+      "audio": "assets/audio/think_big.mp3"
+    },
+    {
+      "id": 9,
+      "title": "The Power of Habit",
+      "text": "Understand how habits work and how to change them for a better life.",
+      "rating": 4.9,
+      "img": "assets/images/img_8.png",
+      "audio": "assets/audio/power_of_habit.mp3"
+    },
+    {
+      "id": 10,
+      "title": "Night Stories",
+      "text": "Relaxing bedtime stories designed to help you unwind and sleep better.",
+      "rating": 4.2,
+      "img": "assets/images/img_9.png",
+      "audio": "assets/audio/night_stories.mp3"
+    }
+  ]
+
